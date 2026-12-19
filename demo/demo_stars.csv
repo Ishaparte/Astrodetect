@@ -1,0 +1,14 @@
+star_id,target,stage1,stage2,pred
+TIC15692883,TIC 15692883,planet,planet,planet
+TIC84339983,TIC 84339983,planet,planet,planet
+VSX_V0600_Aql,290.25979 8.51633,variable,cepheid,variable
+VSX_ER_Car,167.42142 -58.83772,variable,cepheid,variable
+VSX_EM_Aur,78.35188 37.09978,variable,eclipsing_binary,variable
+VSX_ASASSN_V_J061045_87_324520_1,92.69111 32.75558,variable,eclipsing_binary,variable
+VSX_AX_CrB,229.91725 31.8425,variable,rotational,variable
+VSX_ASAS_J040321_1716_7,60.84317 17.27419,variable,rotational,variable
+VSX_BT_Peg,324.09967 26.30197,variable,rr_lyrae,variable
+VSX_ASAS_J140013_5759_4,210.05329 -57.98967,variable,rr_lyrae,variable
+TIC13533330,TIC 13533330,planet,planet,variable
+TIC27064468,TIC 27064468,planet,planet,variable
+TIC395171208,TIC 395171208,planet,planet,variable

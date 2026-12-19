@@ -1,0 +1,69 @@
+{
+  "stage1": {
+    "model": "Random Forest",
+    "cv_macro_f1": {
+      "Logistic Regression": 0.9055142190366678,
+      "Random Forest": 0.9193019859369418,
+      "XGBoost": 0.9184116771436142
+    },
+    "test_accuracy": 0.9292035398230089,
+    "test_macro_f1": 0.9226027397260275,
+    "per_class": {
+      "planet": {
+        "precision": 0.96,
+        "recall": 0.8470588235294118,
+        "f1-score": 0.9,
+        "support": 85.0
+      },
+      "variable": {
+        "precision": 0.9139072847682119,
+        "recall": 0.9787234042553191,
+        "f1-score": 0.9452054794520548,
+        "support": 141.0
+      }
+    },
+    "n_train_stars": 902,
+    "n_test_stars": 226,
+    "inference_ms_per_star_model_only": 0.7381681415955
+  },
+  "stage2": {
+    "model": "XGBoost",
+    "cv_macro_f1": {
+      "Logistic Regression": 0.8717725877468474,
+      "Random Forest": 0.8912964017322448,
+      "XGBoost": 0.903963058263025
+    },
+    "test_accuracy": 0.8904109589041096,
+    "test_macro_f1": 0.8901767529582594,
+    "per_class": {
+      "cepheid": {
+        "precision": 0.8333333333333334,
+        "recall": 0.9090909090909091,
+        "f1-score": 0.8695652173913043,
+        "support": 22.0
+      },
+      "eclipsing_binary": {
+        "precision": 0.9285714285714286,
+        "recall": 0.8863636363636364,
+        "f1-score": 0.9069767441860465,
+        "support": 44.0
+      },
+      "rotational": {
+        "precision": 0.8867924528301887,
+        "recall": 0.8703703703703703,
+        "f1-score": 0.8785046728971962,
+        "support": 54.0
+      },
+      "rr_lyrae": {
+        "precision": 0.8888888888888888,
+        "recall": 0.9230769230769231,
+        "f1-score": 0.9056603773584906,
+        "support": 26.0
+      }
+    },
+    "n_train_stars": 582,
+    "n_test_stars": 146,
+    "inference_ms_per_star_model_only": 0.03643219190975013
+  },
+  "model_size_kb": 4048.693359375
+}
